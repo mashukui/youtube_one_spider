@@ -6,7 +6,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)](https://github.com/mashukui/youtube_one_spider) [![Version](https://img.shields.io/badge/version-v1.0-brightgreen)](https://github.com/mashukui/youtube_one_spider) [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)](LICENSE)
 
-[Product Page](https://mashukui.github.io/youtube_one_spider/) · [Get the App](https://mgnb.pro/product/youtube) · [Video Demo](https://www.bilibili.com/video/BV1oUC1zEEsu/) · [Issues](https://github.com/mashukui/youtube_one_spider/issues)
+[Product Page](https://mashukui.github.io/youtube_one_spider/) · [Get the App](https://mgnb.pro/product/youtube) · [Video Demo](https://www.bilibili.com/video/BV1oUC1zEEsu/) · [Samples](#sample-downloads) · [Issues](https://github.com/mashukui/youtube_one_spider/issues)
 
 </div>
 
@@ -40,6 +40,7 @@ Typical use cases include cross-border operations, content research, brand monit
 docs/      GitHub Pages product homepage
 src/       Redacted UI skeleton (10 Python modules)
 assets/    README screenshots
+examples/  Sample export files
 ```
 
 Skeleton entry point: [src/youtube_one_spider.py](src/youtube_one_spider.py)
@@ -111,6 +112,20 @@ Downloaded videos are saved under `videos/` in keyword, channel, or single-video
 ![Video download UI](assets/screenshots/download-ui.jpg)
 
 ![Downloaded video files](assets/screenshots/download-result.jpg)
+
+## Sample Downloads
+
+These five samples come from actual v1.0 exports and keep the original column names and order. The CSV files use UTF-8 with a BOM and can be opened in Excel, WPS Office, or pandas.
+
+| Module | Rows | Columns | Download |
+| --- | ---: | ---: | --- |
+| Video Search | 20 | 21 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_search_sample.csv) |
+| Channel Videos | 20 | 23 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_channel_sample.csv) |
+| Single Videos | 11 | 18 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_video_sample.csv) |
+| Comments | 16 | 13 | [XLSX](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_comments_sample.xlsx) |
+| Creator Discovery | 20 | 25 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_creators_sample.csv) |
+
+Values reflect the collection snapshot. Video and channel descriptions, contact details, and local download paths were redacted. The comments sample omits comment text and author profile links, replaces author names and identifiers, and preserves the original reply relationships.
 
 ## 📊 Output Fields
 

@@ -6,7 +6,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)](https://github.com/mashukui/youtube_one_spider) [![Version](https://img.shields.io/badge/version-v1.0-brightgreen)](https://github.com/mashukui/youtube_one_spider) [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)](LICENSE)
 
-[产品主页](https://mashukui.github.io/youtube_one_spider/) · [获取软件](https://mgnb.pro/product/youtube) · [使用演示](https://www.bilibili.com/video/BV1oUC1zEEsu/) · [问题反馈](https://github.com/mashukui/youtube_one_spider/issues)
+[产品主页](https://mashukui.github.io/youtube_one_spider/) · [获取软件](https://mgnb.pro/product/youtube) · [使用演示](https://www.bilibili.com/video/BV1oUC1zEEsu/) · [示例数据](#示例数据下载) · [问题反馈](https://github.com/mashukui/youtube_one_spider/issues)
 
 </div>
 
@@ -40,6 +40,7 @@
 docs/       GitHub Pages 产品主页
 src/        脱敏界面骨架（10 个 Python 模块）
 assets/     README 截图
+examples/   采集结果示例
 ```
 
 界面骨架入口：[src/youtube_one_spider.py](src/youtube_one_spider.py)
@@ -111,6 +112,20 @@ assets/     README 截图
 ![视频下载界面](assets/screenshots/download-ui.jpg)
 
 ![下载的视频文件](assets/screenshots/download-result.jpg)
+
+## 示例数据下载
+
+五份样例来自 v1.0 的真实采集导出，保留原始列名和列顺序。CSV 使用带 BOM 的 UTF-8 编码，可用 Excel、WPS 或 pandas 打开。
+
+| 功能 | 数据行 | 列数 | 下载 |
+| --- | ---: | ---: | --- |
+| 搜索视频 | 20 | 21 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_search_sample.csv) |
+| 主页视频 | 20 | 23 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_channel_sample.csv) |
+| 单视频 | 11 | 18 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_video_sample.csv) |
+| 采集评论 | 16 | 13 | [XLSX](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_comments_sample.xlsx) |
+| 采集红人 | 20 | 25 | [CSV](https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_creators_sample.csv) |
+
+数据为采集时的快照。视频简介、频道描述、联系方式与本机下载路径已脱敏。评论样例省略了正文和评论者主页，替换了作者与标识，保留原有的评论与回复关系。
 
 ## 📊 输出字段
 
