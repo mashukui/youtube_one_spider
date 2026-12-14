@@ -1,0 +1,43 @@
+name: Bug report
+description: 反馈软件使用问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿在截图中暴露 API Key、账号密码、邮箱或其他敏感信息。
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      placeholder: v1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows
+        - macOS
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 请说明操作步骤、报错内容和预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志
+      description: 请粘贴脱敏后的日志内容
+      render: text
+  - type: input
+    id: video
+    attributes:
+      label: 相关链接（可选）
+      placeholder: 复现问题的视频或频道链接
