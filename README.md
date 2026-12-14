@@ -6,7 +6,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)](https://github.com/mashukui/youtube_one_spider) [![Version](https://img.shields.io/badge/version-v1.0-brightgreen)](https://github.com/mashukui/youtube_one_spider) [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)](LICENSE)
 
-[产品主页](https://mgnb.pro/product/youtube) · [获取软件](#-获取软件) · [使用演示](#-演示视频) · [问题反馈](https://github.com/mashukui/youtube_one_spider/issues)
+[产品主页](https://mgnb.pro/product/youtube) · [获取软件](#-获取软件) · [使用演示](#演示视频) · [问题反馈](https://github.com/mashukui/youtube_one_spider/issues)
 
 </div>
 
@@ -152,6 +152,12 @@ telegram链接,whatsapp链接,twitter链接,facebook链接,instagram链接,tikto
 6. 采集结束后，在软件所在目录查看 CSV/Excel 结果。
 
 > 评论采集不需要 API Key；其余四个功能需要配置 Key。
+
+## 演示视频
+
+> 演示视频正在整理，发布后会在本页更新。
+
+<!-- TODO: 在此处替换为演示视频链接 -->
 
 ## 💻 支持系统
 
