@@ -197,7 +197,7 @@ telegram链接,whatsapp链接,twitter链接,facebook链接,instagram链接,tikto
 
 ## 🔑 API Key 与配额
 
-- 使用 YouTube Data API v3。
+- 使用 YouTube Data API v3。首次配置请参考[申请 YouTube Data API v3 Key 的图文教程](https://mp.weixin.qq.com/s/cFQ8GM3EK5B448qLWytsBw)。
 - 支持一行填写一个 Key，可配置多个。
 - 某个 Key 额度用尽或失效时，软件自动切换到下一个 Key。
 - Key 只保存在本地隐藏配置中，不会上传到本仓库。

@@ -173,7 +173,7 @@ yt-dlp and a static ffmpeg binary are bundled. End users do not need to install 
 
 ## 🔑 API Keys and Quota
 
-- Uses the YouTube Data API v3.
+- Uses the YouTube Data API v3. For first-time setup, see [How to get a YouTube Data API v3 key (Chinese)](https://mp.weixin.qq.com/s/cFQ8GM3EK5B448qLWytsBw).
 - Multiple keys can be entered, one per line.
 - When a key reaches its quota or becomes invalid, the app automatically switches to the next key.
 - Keys are stored only in the local hidden configuration and are never uploaded to this repository.
