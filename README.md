@@ -1,6 +1,6 @@
 <div align="center">
 
-# YouTube 五合一采集软件 · youtube_one_spider
+# YouTube 聚合采集软件 · youtube_one_spider
 
 **搜索视频 / 主页视频 / 单视频 / 采集评论 / 采集红人**
 
