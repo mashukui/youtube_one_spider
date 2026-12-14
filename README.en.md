@@ -16,7 +16,7 @@
 
 > 🔥 A desktop GUI for YouTube data collection, covering keyword search, channel videos, video details, comments, and creator discovery.
 >
-> 💡 Windows and macOS are supported. No Python environment is required. This repository is used for product information, release distribution, and issue tracking. The complete source code is not publicly available.
+> 💡 Windows and macOS are supported. No Python environment is required. This repository is used for product information, release distribution, and issue tracking. Production collection, licensing and download implementations are not public; a redacted UI skeleton is provided under `src/`.
 
 ## 👋 Overview
 
@@ -33,6 +33,16 @@ It combines five common YouTube data collection workflows in one desktop applica
 | 👤 Creator Discovery | Search channels by keyword, country, and subscriber count, with optional contact enrichment | `ytb红人_<timestamp>.csv` |
 
 Typical use cases include cross-border operations, content research, brand monitoring, public-opinion analysis, and lawful data research.
+
+## 🧩 Project structure
+
+```text
+docs/      GitHub Pages product homepage
+src/       Redacted UI skeleton (10 Python modules)
+assets/    README screenshots
+```
+
+Skeleton entry point: [src/youtube_one_spider.py](src/youtube_one_spider.py)
 
 ## ⚙️ Features
 
