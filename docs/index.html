@@ -18,44 +18,256 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"YouTube 五合一采集软件","alternateName":"youtube_one_spider","applicationCategory":"BusinessApplication","operatingSystem":"Windows, macOS","softwareVersion":"1.0","description":"搜索视频、主页视频、单视频、评论和红人数据采集桌面工具。","url":"https://mashukui.github.io/youtube_one_spider/","downloadUrl":"https://mgnb.pro/product/youtube"}
 </script>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
+<meta name="color-scheme" content="light dark">
 </head>
 <body>
-<header class="site-header"><div class="wrap nav">
-<a class="brand" href="#top"><img class="brand-logo" src="images/ytb_logo.png" width="38" height="28" alt="YouTube"><span>YouTube 五合一采集<small>youtube_one_spider</small></span></a>
-<nav class="links" aria-label="主导航"><a href="#features">功能</a><a href="#screens">界面</a><a href="#output">输出</a><a href="#workflow">流程</a><a href="#faq">FAQ</a><a href="https://mashukui.github.io/blog/" target="_blank" rel="noopener">博客</a><div class="support-menu"><button class="support-trigger" type="button">技术支持</button><div class="support-popover"><img src="images/wechatv4.png" width="1146" height="392" alt="马哥公众号，扫码关注获取技术支持"></div></div><a href="https://github.com/mashukui/youtube_one_spider" target="_blank" rel="noopener">GitHub</a></nav>
-<div class="actions"><div class="lang-switch" aria-label="语言切换"><a class="active" href="./">中文</a><a href="en/">EN</a></div><a class="button secondary" href="https://www.bilibili.com/video/BV1oUC1zEEsu/" target="_blank" rel="noopener">看演示</a><a class="button primary" href="https://mgnb.pro/product/youtube" target="_blank" rel="noopener">获取软件</a></div>
-</div></header>
-<main>
-<section class="hero" id="top"><div class="wrap hero-grid">
-<div><span class="eyebrow">YouTube Data Collection · v1.0</span><h1>从关键词到红人，<br><em>一套界面</em>完成 YouTube 数据采集</h1><p class="hero-copy">搜索视频、采集博主主页、批量获取单视频详情、整理评论，再筛选红人并补抓联系方式。五个常用流程集中在一个桌面软件里。</p><div class="hero-actions"><a class="button primary" href="https://www.bilibili.com/video/BV1oUC1zEEsu/" target="_blank" rel="noopener">▶ 观看完整演示</a><a class="button secondary" href="https://mgnb.pro/product/youtube" target="_blank" rel="noopener">获取软件</a></div><div class="hero-note"><span>Windows / macOS</span><span>无需 Python</span><span>内置 yt-dlp + ffmpeg</span><span>多 Key 轮换</span></div></div>
-<figure class="hero-media"><img src="images/search-ui.jpg" width="1600" alt="YouTube 五合一采集软件搜索视频界面"><figcaption>搜索视频：关键词、日期、排序和下载选项</figcaption></figure>
-</div></section>
-<div class="stats"><div class="wrap stats-inner"><div class="stat"><strong>5</strong><span>采集功能</span></div><div class="stat"><strong>100</strong><span>导出字段总数</span></div><div class="stat"><strong>2</strong><span>支持平台</span></div><div class="stat"><strong>1</strong><span>套统一界面</span></div></div></div>
-<section><div class="wrap"><div class="section-head"><div><span class="eyebrow">Use cases</span><h2>从内容发现到红人联系</h2></div><p>把搜索、筛选、详情、评论和联系方式放进同一条工作流，减少在多个工具之间切换。</p></div><div class="scenarios"><article class="scenario"><div class="scenario-icon">01</div><h3>内容研究</h3><p>分析关键词下的热门视频、分类、标签和发布节奏，辅助选题与内容规划。</p></article><article class="scenario"><div class="scenario-icon">02</div><h3>竞品监测</h3><p>按频道批量跟踪视频表现，记录播放、点赞、评论和发布时间变化。</p></article><article class="scenario"><div class="scenario-icon">03</div><h3>舆情与评论</h3><p>采集视频评论、作者、点赞和回复数，支持一级评论与二级评论筛选。</p></article><article class="scenario"><div class="scenario-icon">04</div><h3>红人筛选</h3><p>按国家、粉丝数筛选频道，补抓邮箱和社媒，为出海合作建立候选名单。</p></article></div></div></section>
-<section id="features"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Features</span><h2>五类功能，统一体验</h2></div><p>每个 Tab 独立完成一类任务，共享登录、配置、日志和结果目录。</p></div><div class="features">
-<article class="feature featured"><span class="tag">01 / SEARCH</span><h3>搜索视频</h3><p>输入关键词和日期范围，采集视频详情：播放、点赞、评论、分类、标签、清晰度、字幕和直播状态。</p><div class="pills"><span class="pill">21 个字段</span><span class="pill">日期筛选</span><span class="pill">可选下载</span></div></article>
-<article class="feature"><span class="tag">02 / CHANNEL</span><h3>主页视频</h3><p>批量粘贴主页链接，按日期和前几条筛选，补充粉丝、总播放、注册日期和国家。</p><div class="pills"><span class="pill">23 个字段</span><span class="pill">频道统计</span></div></article>
-<article class="feature"><span class="tag">03 / SINGLE</span><h3>单视频</h3><p>批量输入视频链接，获取完整详情；需要时直接下载 MP4 到单视频目录。</p><div class="pills"><span class="pill">18 个字段</span><span class="pill">MP4 下载</span></div></article>
-<article class="feature"><span class="tag">04 / COMMENTS</span><h3>采集评论</h3><p>按日期或热门排序，设置评论数量，并选择是否包含二级评论；最终导出 Excel。</p><div class="pills"><span class="pill">13 个字段</span><span class="pill">二级评论</span><span class="pill">无需 Key</span></div></article>
-<article class="feature"><span class="tag">05 / CREATOR</span><h3>采集红人</h3><p>按关键词、国家、粉丝数筛选博主，支持补抓 About 页的邮箱和社媒联系方式。</p><div class="pills"><span class="pill">25 个字段</span><span class="pill">联系方式</span><span class="pill">国家多选</span></div></article>
-</div></div></section>
-<section id="screens" class="showcase"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Screens</span><h2>界面和结果，直接看</h2></div><p>以下截图来自实际软件，演示数据仅用于说明字段和流程。</p></div>
-<div class="row"><div class="copy"><span class="eyebrow">01 / Search</span><h3>搜索视频</h3><p>从关键词开始，按日期和排序方式找到视频，再批量补齐详情字段。</p><ul><li>播放、点赞、评论与简介</li><li>分类、标签、清晰度、字幕</li><li>频道信息与下载状态</li></ul></div><div class="media"><figure class="shot"><img src="images/search-result.jpg" loading="lazy" alt="搜索视频结果 CSV"><figcaption>搜索结果 CSV：21 个字段</figcaption></figure></div></div>
-<div class="row reverse"><div class="copy"><span class="eyebrow">02 / Channel</span><h3>主页视频</h3><p>一次粘贴多个博主主页链接，按日期、前几条筛选后采集上传视频。</p><ul><li>博主粉丝数、视频数、总播放</li><li>博主注册日期与国家</li><li>视频详情与下载状态</li></ul></div><div class="media"><figure class="shot"><img src="images/home-ui.jpg" loading="lazy" alt="主页视频采集界面"><figcaption>主页视频：批量输入主页链接</figcaption></figure><figure class="shot"><img src="images/home-result.jpg" loading="lazy" alt="主页视频结果 CSV"><figcaption>主页视频结果：23 个字段</figcaption></figure></div></div>
-<div class="row"><div class="copy"><span class="eyebrow">03 / Single</span><h3>单视频</h3><p>批量粘贴视频链接，快速获取单视频详情。需要归档时，可直接下载 MP4。</p><ul><li>标题、时长、发布时间</li><li>播放、点赞、评论、标签、分类</li><li>可选 MP4 下载</li></ul></div><div class="media"><figure class="shot"><img src="images/single-ui.jpg" loading="lazy" alt="单视频采集界面"><figcaption>单视频：链接批量粘贴</figcaption></figure><figure class="shot"><img src="images/single-result.jpg" loading="lazy" alt="单视频结果 CSV"><figcaption>单视频结果：18 个字段</figcaption></figure></div></div>
-<div class="row reverse"><div class="copy"><span class="eyebrow">04 / Comments</span><h3>采集评论</h3><p>每个视频设置采集数量，按日期或热门排序，可选择是否包含二级评论。</p><ul><li>内容、作者、点赞、回复数</li><li>是否二级评论与父评论 ID</li><li>最终 XLSX；临时 CSV 在 jsons/</li></ul></div><div class="media"><figure class="shot"><img src="images/comment-ui.jpg" loading="lazy" alt="评论采集界面"><figcaption>采集评论：排序与二级评论选项</figcaption></figure><figure class="shot"><img src="images/comment-result.jpg" loading="lazy" alt="评论结果 Excel"><figcaption>评论结果：13 个字段，最终输出 Excel</figcaption></figure></div></div>
-<div class="row"><div class="copy"><span class="eyebrow">05 / Creator</span><h3>采集红人</h3><p>按关键词和国家筛选博主，再按粉丝数区间过滤；需要时补抓邮箱和社媒。</p><ul><li>频道描述、关键词、国家代码</li><li>粉丝数、视频数、总观看</li><li>邮箱说明与社媒链接</li></ul></div><div class="media"><figure class="shot"><img src="images/creator-ui.jpg" loading="lazy" alt="采集红人界面"><figcaption>采集红人：关键词、国家与粉丝筛选</figcaption></figure><figure class="shot"><img src="images/creator-result.jpg" loading="lazy" alt="红人结果 CSV，邮箱列已脱敏"><figcaption>红人结果：25 个字段（邮箱列已脱敏）</figcaption></figure></div></div>
-</div></section>
-<section id="workflow"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Workflow</span><h2>从配置到结果，只要四步</h2></div><p>每个任务都有清晰的输入、运行日志和本地结果文件。</p></div><div class="steps"><article class="step"><span class="kicker">STEP 01</span><h3>配置 Key</h3><p>在【配置Key】中填写 YouTube Data API v3 Key；可一次填写多个，额度用尽自动切换。</p></article><article class="step"><span class="kicker">STEP 02</span><h3>设置任务</h3><p>选择功能 Tab，填写关键词、链接、日期、国家、粉丝数、前几条和下载选项。</p></article><article class="step"><span class="kicker">STEP 03</span><h3>开始采集</h3><p>点击开始执行，在日志区查看进度；采集结果按任务持续写入文件。</p></article><article class="step"><span class="kicker">STEP 04</span><h3>导出使用</h3><p>CSV/Excel 生成在软件目录，下载视频按关键词、博主昵称或单视频分目录。</p></article></div></div></section>
-<section id="output"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Output</span><h2>结构化结果，直接进入分析</h2></div><p>字段覆盖视频、频道、互动、评论、联系方式和下载状态，方便继续清洗与建模。</p></div><table class="table"><thead><tr><th>功能</th><th>输出文件</th><th>字段数</th><th>核心内容</th></tr></thead><tbody><tr><td>搜索视频</td><td><code>ytb搜索视频_时间戳.csv</code></td><td>21</td><td>关键词、视频、频道、分类、标签、下载</td></tr><tr><td>主页视频</td><td><code>ytb主页视频_时间戳.csv</code></td><td>23</td><td>博主统计、视频详情、下载</td></tr><tr><td>单视频</td><td><code>ytb单视频_时间戳.csv</code></td><td>18</td><td>视频详情、频道信息、下载</td></tr><tr><td>采集评论</td><td><code>ytb评论_时间戳.xlsx</code></td><td>13</td><td>评论、作者、二级评论、父评论</td></tr><tr><td>采集红人</td><td><code>ytb红人_时间戳.csv</code></td><td>25</td><td>频道、国家、粉丝、社媒、邮箱</td></tr></tbody></table><p class="output-note">CSV 使用 UTF-8 BOM，适合 Excel / WPS 直接打开；评论的临时 CSV 在 jsons/，最终以 XLSX 为准。</p></div></section>
-<section id="download"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Download</span><h2>可选下载，按来源自动归档</h2></div><p>搜索、主页和单视频任务都可以选择是否下载视频，默认优先兼容 MP4。</p></div><div class="row"><div class="media"><figure class="shot"><img src="images/download-ui.jpg" loading="lazy" alt="视频下载界面"><figcaption>下载选项：内置 yt-dlp 与 ffmpeg</figcaption></figure><figure class="shot"><img src="images/download-result.jpg" loading="lazy" alt="下载后的视频文件"><figcaption>下载结果按目录整理</figcaption></figure></div><div class="copy"><span class="eyebrow">MP4 ready</span><h3>一次配置，直接下载</h3><p>Windows / macOS 客户端已内置 yt-dlp 和静态 ffmpeg，最终用户不需要另外安装下载工具。</p><ul><li>videos/关键词/</li><li>videos/博主昵称/</li><li>videos/单视频/</li><li>文件名：视频ID_视频标题.扩展名</li></ul></div></div></div></section>
-<section id="key"><div class="wrap"><div class="row reverse"><div class="copy"><span class="eyebrow">API Key</span><h3>多 Key 轮换，少中断</h3><p>搜索视频、主页视频、单视频和采集红人使用 YouTube Data API v3。配置多个 Key 后，额度用尽或失效时自动切换。</p><ul><li>Key 只保存在本地隐藏配置</li><li>不会上传到 GitHub</li><li>评论采集无需 API Key</li></ul></div><div class="media"><figure class="shot"><img src="images/config-key.jpg" loading="lazy" alt="配置 YouTube API Key 窗口顶部"><figcaption>配置Key窗口 · 截图已裁掉 Key 输入区</figcaption></figure></div></div></div></section>
-<section id="demo"><div class="wrap"><div class="demo"><div><h2>先看完整演示，再决定是否适合</h2><p>演示包含配置 Key、搜索视频、主页视频、单视频、评论和红人的完整操作流程。</p></div><a class="button light" href="https://www.bilibili.com/video/BV1oUC1zEEsu/" target="_blank" rel="noopener">▶ 在 Bilibili 观看</a></div></div></section>
-<section id="license"><div class="wrap"><div class="section-head"><div><span class="eyebrow">License</span><h2>一机一码，长期维护</h2></div><p>授权、价格和续费方案以开通页面为准。</p></div><div class="license-grid"><article class="license"><span class="pill">授权</span><strong>一机一码</strong><p>一个授权只在一台电脑运行，不支持多台电脑共用。</p></article><article class="license"><span class="pill">运行</span><strong>单实例</strong><p>一台电脑同时只运行一个软件实例，不支持多开。</p></article><article class="license"><span class="pill">维护</span><strong>持续更新</strong><p>软件由作者长期维护，更新与续费规则以购买页面为准。</p></article></div><div class="license-cta"><a class="button primary" href="https://mgnb.pro/product/youtube" target="_blank" rel="noopener">查看授权与价格</a><span>具体卡密类型、价格和续费方式以开通页为准。</span></div></div></section>
-<section id="faq"><div class="wrap"><div class="section-head"><div><span class="eyebrow">FAQ</span><h2>购买前常见问题</h2></div><p>关于系统、API Key、结果文件和下载的说明。</p></div><div class="faq"><details><summary>需要安装 Python 吗？</summary><p>不需要。Windows / macOS 客户端已打包运行环境，下载后登录即可使用。</p></details><details><summary>采集评论需要 API Key 吗？</summary><p>不需要。搜索视频、主页视频、单视频和采集红人需要配置 YouTube Data API v3 Key。</p></details><details><summary>结果文件保存在哪里？</summary><p>默认在软件所在目录。搜索、主页、单视频和红人输出 CSV；评论最终输出 XLSX，临时 CSV 在 jsons/；视频在 videos/。</p></details><details><summary>API Key 额度用尽怎么办？</summary><p>在【配置Key】中填写多个 Key，软件会自动切换到下一个可用 Key；也可以更换 Key 或等待配额恢复。</p></details><details><summary>视频下载失败怎么办？</summary><p>先检查网络/代理、视频是否可访问，以及软件目录是否有写入权限。下载失败不会删除同行的视频详情。</p></details><details><summary>更新需要重新购买吗？</summary><p>授权有效期内更新版本无需重复购买，具体以购买页面和续费说明为准。</p></details></div></div></section>
-<section class="legal"><div class="wrap legal-inner"><div><h2>使用边界与平台关系</h2></div><div><p>本工具用于合法合规的数据整理、内容研究和自有业务场景。请遵守 YouTube 服务条款、API 服务条款、隐私政策、当地法律和数据保护要求，并合理控制任务频率。</p><p>请勿用于高频或破坏性请求、未经授权采集或传播个人敏感信息、侵犯平台或作者权益，以及其他违反法律法规的用途。</p><p>本软件与 YouTube、Google 不存在隶属、授权代理或官方合作关系。YouTube 和 Google 是其各自权利人的商标。</p></div></div></section>
-</main>
-<footer class="footer"><div class="wrap"><div class="footer-support"><strong>技术支持</strong><img src="images/wechatv4.png" width="250" alt="马哥公众号，微信搜一搜：老男孩的平凡之路"></div><div class="footer-top"><h2>先看演示，再选择适合你的版本</h2><div class="footer-actions"><a class="button secondary" href="https://github.com/mashukui/youtube_one_spider" target="_blank" rel="noopener">GitHub 仓库</a><a class="button primary" href="https://mgnb.pro/product/youtube" target="_blank" rel="noopener">获取软件</a></div></div><div class="footer-bottom"><span>youtube_one_spider · 爬油管聚合软件 v1.0</span><div class="footer-links"><a href="https://github.com/mashukui/youtube_one_spider" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/mashukui/youtube_one_spider/blob/main/README.md" target="_blank" rel="noopener">中文 README</a><a href="https://github.com/mashukui/youtube_one_spider/blob/main/README.en.md" target="_blank" rel="noopener">English README</a><a href="https://www.bilibili.com/video/BV1oUC1zEEsu/" target="_blank" rel="noopener">使用演示</a><a href="https://mashukui.github.io/blog/" target="_blank" rel="noopener">博客</a><a href="https://mgnb.pro/product/youtube" target="_blank" rel="noopener">授权开通</a></div></div></div></footer>
+  <a class="skip-link" href="#main-content">跳转到正文</a>
+  <header class="site-header">
+    <div class="wrap nav-shell">
+      <a class="brand" href="#top"><img src="images/ytb_logo.png" width="1288" height="956" alt=""><span>YouTube 五合一采集</span></a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#workflow">流程</a>
+        <a href="#output">输出</a>
+        <a href="#license">授权</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">技术支持</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="language-switch" aria-label="语言切换"><a href="./" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a><a href="en/" hreflang="en" lang="en">EN</a></div>
+        <a class="button primary nav-cta" href="https://mgnb.pro/product/youtube">获取软件</a>
+        <details class="mobile-menu">
+          <summary>菜单</summary>
+          <nav aria-label="移动端导航">
+            <a href="#features">功能</a>
+            <a href="#workflow">流程</a>
+            <a href="#output">输出</a>
+            <a href="#license">授权</a>
+            <a href="#faq">FAQ</a>
+            <a href="#support">技术支持</a>
+            <a class="mobile-cta" href="https://mgnb.pro/product/youtube">获取软件</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="wrap hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">YouTube<br>五合一采集软件</h1>
+        <p class="hero-copy">搜索视频、采集频道视频与单视频详情、整理评论、筛选红人，并导出 CSV 或 Excel。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://www.bilibili.com/video/BV1oUC1zEEsu/">观看使用演示</a>
+          <a class="button secondary" href="https://mgnb.pro/product/youtube">获取软件</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <div class="product-frame">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span translate="no">youtube_one_spider v1.0</span></div>
+          <a href="images/search-ui.jpg"><img src="images/search-ui.jpg" width="1600" height="1206" alt="桌面客户端的搜索视频界面，显示五个功能标签、搜索设置和运行日志" fetchpriority="high"></a>
+        </div>
+        <figcaption>真实软件界面 · 搜索视频</figcaption>
+      </figure>
+    </section>
+
+    <section class="requirements" id="key" aria-labelledby="requirements-title">
+      <div class="wrap requirements-inner">
+        <h2 id="requirements-title">使用前请先确认</h2>
+        <dl>
+          <div><dt>Windows / macOS</dt><dd>桌面客户端无需安装 Python。</dd></div>
+          <div><dt>账号与网络</dt><dd>需登录已开通的账号，并能访问 YouTube。</dd></div>
+          <div><dt>YouTube Data API v3 Key</dt><dd>采集评论无需 Key，其余四项需配置。 <a href="https://mp.weixin.qq.com/s/cFQ8GM3EK5B448qLWytsBw">API Key 获取教程</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <header class="section-heading">
+        <h2 id="features-title">五个采集功能</h2>
+        <p>展开任意功能，查看软件界面和导出效果。点击截图可查看原图。</p>
+      </header>
+      <div id="screens" class="modules">
+        <details name="module-preview" class="module" open>
+          <summary>
+            <span class="module-title">搜索视频</span>
+            <span class="module-copy">按关键词、日期和排序方式查找视频，导出播放量、点赞、评论、标签和频道信息。</span>
+            <span class="module-meta">CSV</span>
+          </summary>
+          <div class="module-shots">
+            <figure><a href="images/search-ui.jpg"><img src="images/search-ui.jpg" width="1600" height="1206" alt="搜索视频 / 软件界面" loading="lazy" decoding="async"></a><figcaption>软件界面</figcaption></figure>
+            <figure><a href="images/search-result.jpg"><img src="images/search-result.jpg" width="1600" height="813" alt="搜索视频 / 导出结果" loading="lazy" decoding="async"></a><figcaption>导出结果</figcaption></figure>
+          </div>
+        </details>
+        <details name="module-preview" class="module">
+          <summary>
+            <span class="module-title">主页视频</span>
+            <span class="module-copy">批量输入频道主页链接，按日期或条数采集上传视频，同时导出频道粉丝数、观看量等统计。</span>
+            <span class="module-meta">CSV</span>
+          </summary>
+          <div class="module-shots">
+            <figure><a href="images/home-ui.jpg"><img src="images/home-ui.jpg" width="1600" height="1228" alt="主页视频 / 软件界面" loading="lazy" decoding="async"></a><figcaption>软件界面</figcaption></figure>
+            <figure><a href="images/home-result.jpg"><img src="images/home-result.jpg" width="1600" height="819" alt="主页视频 / 导出结果" loading="lazy" decoding="async"></a><figcaption>导出结果</figcaption></figure>
+          </div>
+        </details>
+        <details name="module-preview" class="module">
+          <summary>
+            <span class="module-title">单视频</span>
+            <span class="module-copy">批量粘贴视频链接，获取标题、时长、发布时间和互动数据，需要时可下载 MP4。</span>
+            <span class="module-meta">CSV</span>
+          </summary>
+          <div class="module-shots">
+            <figure><a href="images/single-ui.jpg"><img src="images/single-ui.jpg" width="1600" height="1254" alt="单视频 / 软件界面" loading="lazy" decoding="async"></a><figcaption>软件界面</figcaption></figure>
+            <figure><a href="images/single-result.jpg"><img src="images/single-result.jpg" width="1600" height="829" alt="单视频 / 导出结果" loading="lazy" decoding="async"></a><figcaption>导出结果</figcaption></figure>
+          </div>
+        </details>
+        <details name="module-preview" class="module">
+          <summary>
+            <span class="module-title">采集评论</span>
+            <span class="module-copy">按日期或热度采集视频评论，设置条数，并选择是否包含二级回复。</span>
+            <span class="module-meta">XLSX</span>
+          </summary>
+          <div class="module-shots">
+            <figure><a href="images/comment-ui.jpg"><img src="images/comment-ui.jpg" width="1600" height="1236" alt="采集评论 / 软件界面" loading="lazy" decoding="async"></a><figcaption>软件界面</figcaption></figure>
+            <figure><a href="images/comment-result.jpg"><img src="images/comment-result.jpg" width="1600" height="802" alt="采集评论 / 导出结果" loading="lazy" decoding="async"></a><figcaption>导出结果</figcaption></figure>
+          </div>
+        </details>
+        <details name="module-preview" class="module">
+          <summary>
+            <span class="module-title">采集红人</span>
+            <span class="module-copy">按关键词、国家或地区和粉丝数筛选频道，可补充公开邮箱与社媒链接。</span>
+            <span class="module-meta">CSV</span>
+          </summary>
+          <div class="module-shots">
+            <figure><a href="images/creator-ui.jpg"><img src="images/creator-ui.jpg" width="1600" height="1239" alt="采集红人 / 软件界面" loading="lazy" decoding="async"></a><figcaption>软件界面</figcaption></figure>
+            <figure><a href="images/creator-result.jpg"><img src="images/creator-result.jpg" width="1600" height="810" alt="采集红人 / 导出结果（邮箱已脱敏）" loading="lazy" decoding="async"></a><figcaption>导出结果（邮箱已脱敏）</figcaption></figure>
+          </div>
+        </details>
+      </div>
+      <p class="download-note" id="download"><strong>可选视频下载</strong> 搜索视频、主页视频和单视频支持可选下载，优先保存为 MP4，并按关键词、频道昵称或单视频归档。客户端已内置 yt-dlp 和 FFmpeg。</p>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="wrap section">
+        <header class="section-heading">
+          <h2 id="workflow-title">从配置到导出</h2>
+        </header>
+        <ol class="steps">
+        <li><h3>配置 Key</h3><p>在【配置Key】中填写 YouTube Data API v3 Key。评论任务可以跳过此步。</p></li>
+        <li><h3>设置任务</h3><p>选择功能标签，填写关键词或链接，再设置筛选条件。</p></li>
+        <li><h3>开始采集</h3><p>点击【开始执行】，在日志区查看进度。</p></li>
+        <li><h3>打开结果</h3><p>在软件目录打开 CSV 或 Excel 文件。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap section" id="output" aria-labelledby="output-title">
+      <header class="section-heading">
+        <h2 id="output-title">下载真实导出样例</h2>
+        <p>五份样例来自 v1.0 的真实导出，已做脱敏处理。CSV 使用 UTF-8 BOM，可在 Excel 或 WPS 中打开。</p>
+      </header>
+      <ul class="sample-list">
+        <li>
+          <strong>搜索视频</strong>
+          <span class="sample-meta">CSV <span aria-hidden="true">·</span> 21 列</span>
+          <a href="https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_search_sample.csv">下载搜索视频样例</a>
+        </li>
+        <li>
+          <strong>主页视频</strong>
+          <span class="sample-meta">CSV <span aria-hidden="true">·</span> 23 列</span>
+          <a href="https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_channel_sample.csv">下载主页视频样例</a>
+        </li>
+        <li>
+          <strong>单视频</strong>
+          <span class="sample-meta">CSV <span aria-hidden="true">·</span> 18 列</span>
+          <a href="https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_video_sample.csv">下载单视频样例</a>
+        </li>
+        <li>
+          <strong>采集评论</strong>
+          <span class="sample-meta">XLSX <span aria-hidden="true">·</span> 13 列</span>
+          <a href="https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_comments_sample.xlsx">下载采集评论样例</a>
+        </li>
+        <li>
+          <strong>采集红人</strong>
+          <span class="sample-meta">CSV <span aria-hidden="true">·</span> 25 列</span>
+          <a href="https://raw.githubusercontent.com/mashukui/youtube_one_spider/refs/heads/main/examples/youtube_creators_sample.csv">下载采集红人样例</a>
+        </li>
+      </ul>
+      <p class="readme-link"><a href="https://github.com/mashukui/youtube_one_spider/blob/main/README.md">在 README 中查看完整字段</a></p>
+    </section>
+
+    <section class="wrap demo-section" id="demo" aria-labelledby="demo-title">
+      <div class="demo-banner">
+        <div>
+          <h2 id="demo-title">完整操作演示</h2>
+          <p>从配置 Key 到五个功能的采集和导出，一次看完。</p>
+        </div>
+        <a class="button demo-button" href="https://www.bilibili.com/video/BV1oUC1zEEsu/">在 Bilibili 观看</a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="license" aria-labelledby="license-title">
+      <header class="section-heading">
+        <h2 id="license-title">授权与价格</h2>
+        <p>可按使用周期选择付费授权。具体价格、有效期和续费规则以开通页面为准。</p>
+      </header>
+      <dl class="license-grid">
+        <div><dt>一机一码</dt><dd>每份授权绑定一台电脑。</dd></div>
+        <div><dt>单实例运行</dt><dd>同一台电脑同时运行一个软件实例。</dd></div>
+        <div><dt>持续更新</dt><dd>有效期内可更新客户端，具体规则见开通页。</dd></div>
+      </dl>
+      <a class="button primary" href="https://mgnb.pro/product/youtube">查看授权方案</a>
+    </section>
+
+    <section class="faq-band" id="faq" aria-labelledby="faq-title">
+      <div class="wrap section faq-layout">
+        <header class="section-heading"><h2 id="faq-title">常见问题</h2></header>
+        <div class="faq-list">
+        <details><summary>需要安装 Python 吗？</summary><p>不需要。Windows / macOS 客户端已打包运行环境，下载后登录即可使用。</p></details>
+        <details><summary>采集评论需要 API Key 吗？</summary><p>不需要。搜索视频、主页视频、单视频和采集红人需要配置 YouTube Data API v3 Key。</p></details>
+        <details><summary>结果文件保存在哪里？</summary><p>默认在软件所在目录。搜索、主页、单视频和红人输出 CSV；评论最终输出 XLSX，临时 CSV 在 jsons/；视频在 videos/。</p></details>
+        <details><summary>API Key 额度用尽怎么办？</summary><p>可以检查当前项目的剩余配额，等待恢复，或申请提高配额。软件支持多个 Key，某个 Key 失效或配额耗尽时会切换到下一个。同一 Google Cloud 项目的 Key 共享项目配额。</p></details>
+        <details><summary>视频下载失败怎么办？</summary><p>先检查网络/代理、视频是否可访问，以及软件目录是否有写入权限。下载失败不会删除同行的视频详情。</p></details>
+        <details><summary>更新需要重新购买吗？</summary><p>授权有效期内更新版本无需重复购买，具体以购买页面和续费说明为准。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap legal" aria-labelledby="legal-title">
+      <h2 id="legal-title">使用边界与平台关系</h2>
+      <div><p>本工具用于合法合规的数据整理、内容研究和自有业务场景。请遵守 YouTube 服务条款、API 服务条款、隐私政策、当地法律和数据保护要求，并合理控制任务频率。</p><p>请勿用于高频或破坏性请求、未经授权采集或传播个人敏感信息、侵犯平台或作者权益，以及其他违反法律法规的用途。</p><p>本软件与 YouTube、Google 不存在隶属、授权代理或官方合作关系。YouTube 和 Google 是其各自权利人的商标。</p></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="support">
+    <div class="wrap footer-inner">
+      <div class="footer-main">
+        <h2>YouTube 五合一采集</h2>
+        <nav aria-label="页脚导航">
+          <a href="https://github.com/mashukui/youtube_one_spider">GitHub</a>
+          <a href="https://github.com/mashukui/youtube_one_spider/blob/main/README.md">README</a>
+          <a href="https://mashukui.github.io/blog/">博客</a>
+          <a href="https://mgnb.pro/product/youtube">获取软件</a>
+        </nav>
+      </div>
+      <div class="footer-support">
+        <h3>技术支持</h3>
+        <img src="images/wechatv4.png" width="1146" height="392" alt="微信扫码关注公众号 老男孩的平凡之路" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </footer>
+  <script>
+    const menu = document.querySelector('.mobile-menu');
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { menu.open = false; });
+    });
+    menu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
 </body>
 </html>
