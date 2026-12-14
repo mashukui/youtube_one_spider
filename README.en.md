@@ -6,7 +6,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)](https://github.com/mashukui/youtube_one_spider) [![Version](https://img.shields.io/badge/version-v1.0-brightgreen)](https://github.com/mashukui/youtube_one_spider) [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)](LICENSE)
 
-[Product Page](https://mgnb.pro/product/youtube) · [Get the App](#-get-the-app) · [Video Demo](https://www.bilibili.com/video/BV1oUC1zEEsu/) · [Issues](https://github.com/mashukui/youtube_one_spider/issues)
+[Product Page](https://mashukui.github.io/youtube_one_spider/) · [Get the App](https://mgnb.pro/product/youtube) · [Video Demo](https://www.bilibili.com/video/BV1oUC1zEEsu/) · [Issues](https://github.com/mashukui/youtube_one_spider/issues)
 
 </div>
 
