@@ -10,6 +10,10 @@
 
 </div>
 
+<p align="center">
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
+</p>
+
 > 🔥 面向 YouTube 数据采集场景的桌面 GUI 工具，支持关键词搜索、频道主页、视频详情、评论和红人信息采集。
 >
 > 💡 支持 Windows / macOS，下载后免配置 Python 环境；本仓库用于软件介绍、版本发布和问题反馈，完整源码暂不公开。
