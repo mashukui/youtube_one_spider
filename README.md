@@ -38,8 +38,8 @@
 
 ```text
 docs/       GitHub Pages 产品主页
+  images/   README 与产品主页共用截图
 src/        脱敏界面骨架（10 个 Python 模块）
-assets/     README 截图
 examples/   采集结果示例
 ```
 
@@ -65,53 +65,53 @@ examples/   采集结果示例
 
 按关键词、日期采集视频搜索结果，导出播放、点赞、评论、分类、标签、清晰度、字幕、直播状态等字段。
 
-![搜索视频界面](assets/screenshots/search-ui.jpg)
+![搜索视频界面](docs/images/search-ui.jpg)
 
-![搜索视频结果](assets/screenshots/search-result.jpg)
+![搜索视频结果](docs/images/search-result.jpg)
 
 ### 2. 主页视频
 
 批量输入博主主页链接，按日期和前几条筛选，并补充博主粉丝数、视频总数、总播放量、注册日期和国家。
 
-![主页视频界面](assets/screenshots/home-ui.jpg)
+![主页视频界面](docs/images/home-ui.jpg)
 
-![主页视频结果](assets/screenshots/home-result.jpg)
+![主页视频结果](docs/images/home-result.jpg)
 
 ### 3. 单视频
 
 批量输入视频链接，采集单个视频详情，可选下载 MP4。
 
-![单视频界面](assets/screenshots/single-ui.jpg)
+![单视频界面](docs/images/single-ui.jpg)
 
-![单视频结果](assets/screenshots/single-result.jpg)
+![单视频结果](docs/images/single-result.jpg)
 
 ### 4. 采集评论
 
 支持日期/热门排序、采集数量和二级评论筛选。最终结果输出为 Excel，临时 CSV 保存在 `jsons/`。
 
-![采集评论界面](assets/screenshots/comment-ui.jpg)
+![采集评论界面](docs/images/comment-ui.jpg)
 
-![采集评论结果](assets/screenshots/comment-result.jpg)
+![采集评论结果](docs/images/comment-result.jpg)
 
 ### 5. 采集红人
 
 按关键词搜索博主，支持国家/地区多选、粉丝数筛选和联系方式补抓。
 
-![采集红人界面](assets/screenshots/creator-ui.jpg)
+![采集红人界面](docs/images/creator-ui.jpg)
 
-![采集红人结果（邮箱列已脱敏）](assets/screenshots/creator-result.jpg)
+![采集红人结果（邮箱列已脱敏）](docs/images/creator-result.jpg)
 
 ### 6. 配置 Key 与视频下载
 
 首次使用搜索视频、主页视频、单视频或采集红人前，需要在【配置Key】中填写 YouTube Data API v3 Key。
 
-![配置Key窗口](assets/screenshots/config-key.jpg)
+![配置Key窗口](docs/images/config-key.jpg)
 
 下载的视频默认保存到 `videos/` 下的关键词、博主昵称或单视频子目录。
 
-![视频下载界面](assets/screenshots/download-ui.jpg)
+![视频下载界面](docs/images/download-ui.jpg)
 
-![下载的视频文件](assets/screenshots/download-result.jpg)
+![下载的视频文件](docs/images/download-result.jpg)
 
 ## 示例数据下载
 

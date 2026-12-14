@@ -38,8 +38,8 @@ Typical use cases include cross-border operations, content research, brand monit
 
 ```text
 docs/      GitHub Pages product homepage
+  images/  Screenshots shared by the README and product homepage
 src/       Redacted UI skeleton (10 Python modules)
-assets/    README screenshots
 examples/  Sample export files
 ```
 
@@ -65,53 +65,53 @@ Skeleton entry point: [src/youtube_one_spider.py](src/youtube_one_spider.py)
 
 Search by keyword and date, then export views, likes, comments, category, tags, definition, captions, live status, and more.
 
-![Video search UI](assets/screenshots/search-ui.jpg)
+![Video search UI](docs/images/search-ui.jpg)
 
-![Video search results](assets/screenshots/search-result.jpg)
+![Video search results](docs/images/search-result.jpg)
 
 ### 2. Channel Videos
 
 Enter channel URLs, filter by date and result count, and collect channel subscriber count, video count, total views, creation date, and country.
 
-![Channel videos UI](assets/screenshots/home-ui.jpg)
+![Channel videos UI](docs/images/home-ui.jpg)
 
-![Channel video results](assets/screenshots/home-result.jpg)
+![Channel video results](docs/images/home-result.jpg)
 
 ### 3. Single Videos
 
 Enter video URLs, collect video details, and optionally download MP4 files.
 
-![Single video UI](assets/screenshots/single-ui.jpg)
+![Single video UI](docs/images/single-ui.jpg)
 
-![Single video results](assets/screenshots/single-result.jpg)
+![Single video results](docs/images/single-result.jpg)
 
 ### 4. Comments
 
 Sort by date or popularity, set a result limit, and choose whether to include replies. The final result is an Excel file; an intermediate CSV is kept in `jsons/`.
 
-![Comment collection UI](assets/screenshots/comment-ui.jpg)
+![Comment collection UI](docs/images/comment-ui.jpg)
 
-![Comment collection results](assets/screenshots/comment-result.jpg)
+![Comment collection results](docs/images/comment-result.jpg)
 
 ### 5. Creator Discovery
 
 Search channels by keyword, filter by country/region and subscriber count, and optionally enrich contact information.
 
-![Creator discovery UI](assets/screenshots/creator-ui.jpg)
+![Creator discovery UI](docs/images/creator-ui.jpg)
 
-![Creator discovery results (email columns redacted)](assets/screenshots/creator-result.jpg)
+![Creator discovery results (email columns redacted)](docs/images/creator-result.jpg)
 
 ### 6. API Key Setup and Downloads
 
 Before using Video Search, Channel Videos, Single Videos, or Creator Discovery, add a YouTube Data API v3 key in **Configure Key**.
 
-![Configure Key window](assets/screenshots/config-key.jpg)
+![Configure Key window](docs/images/config-key.jpg)
 
 Downloaded videos are saved under `videos/` in keyword, channel, or single-video folders.
 
-![Video download UI](assets/screenshots/download-ui.jpg)
+![Video download UI](docs/images/download-ui.jpg)
 
-![Downloaded video files](assets/screenshots/download-result.jpg)
+![Downloaded video files](docs/images/download-result.jpg)
 
 ## Sample Downloads
 
