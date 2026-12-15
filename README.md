@@ -301,8 +301,4 @@ Copyright (c) 2025-2026 马哥python说. All Rights Reserved.
 
 ---
 
-<div align="center">
-
 更多数据采集工具：<a href="https://mgnb.pro">马哥数据采集工坊</a>
-
-</div>
