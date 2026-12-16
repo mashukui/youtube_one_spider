@@ -199,7 +199,7 @@ Plans and prices are shown on the purchase page:
 
 https://mgnb.pro/product/youtube
 
-- One license is bound to one computer.
+- The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one running instance is allowed per computer.
 - The app is maintained by the author.
 - See the purchase page for current plans and renewal terms.
