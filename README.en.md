@@ -193,16 +193,22 @@ videos/单视频/            Single Videos downloads
 - A failed download does not prevent the video details from being written to CSV.
 - Make sure you have the necessary rights before downloading or using any video.
 
-## 💰 Pricing and Licensing
+## 💰 Pricing
 
-Plans and prices are shown on the purchase page:
+| Plan | Duration | Price | Recommended Usage |
+| --- | --- | --- | --- |
+| Day pass | 1 day | 29 CNY | Trial use or small one-time tasks |
+| Monthly pass | 1 month | 149 CNY | Short-term collection needs |
+| Quarterly pass | 3 months | 349 CNY | Medium-term collection needs |
+| Yearly pass | 1 year | 799 CNY | Long-term stable use |
 
-https://mgnb.pro/product/youtube
+Purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
+
+## 🔐 License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
-- Only one running instance is allowed per computer.
-- The app is maintained by the author.
-- See the purchase page for current plans and renewal terms.
+- Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
+- The software is maintained by the author, and future versions will be published through GitHub Releases.
 
 ## ❓ FAQ
 
