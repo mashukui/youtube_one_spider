@@ -291,6 +291,6 @@ Contact the author for licensing.
 
 <div align="center">
 
-More data collection tools: <a href="https://mgnb.pro">马哥数据采集工坊</a>
+More collection tools (Douyin / Xiaohongshu / Weibo / Kuaishou / YouTube): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
 
 </div>

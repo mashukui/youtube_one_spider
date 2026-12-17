@@ -307,4 +307,4 @@ Copyright (c) 2025-2026 马哥python说. All Rights Reserved.
 
 ---
 
-更多数据采集工具：<a href="https://mgnb.pro">马哥数据采集工坊</a>
+更多采集工具（抖音 / 小红书 / 微博 / 快手 / 油管）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
