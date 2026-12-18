@@ -14,11 +14,11 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> 🔥 A desktop GUI for YouTube data collection, covering keyword search, channel videos, video details, comments, and creator discovery.
+> A desktop GUI for YouTube data collection, covering keyword search, channel videos, video details, comments, and creator discovery.
 >
-> 💡 Windows and macOS are supported. No Python environment is required. This repository is used for product information, release distribution, and issue tracking. Production collection, licensing and download implementations are not public; a redacted UI skeleton is provided under `src/`.
+> Windows and macOS are supported. No Python environment is required. This repository is used for product information, release distribution, and issue tracking. Production collection, licensing and download implementations are not public; a redacted UI skeleton is provided under `src/`.
 
-## 👋 Overview
+## Overview
 
 `youtube_one_spider` is the GitHub project page for **YouTube One Spider v1.0**.
 
@@ -26,15 +26,34 @@ It combines five common YouTube data collection workflows in one desktop applica
 
 | Tab | Purpose | Default Output |
 | --- | --- | --- |
-| 🔎 Video Search | Search videos by keyword and date, then collect video details | `ytb搜索视频_<timestamp>.csv` |
-| 📺 Channel Videos | Collect uploads from one or more channel URLs | `ytb主页视频_<timestamp>.csv` |
-| 🎬 Single Videos | Collect details for video URLs, with optional downloads | `ytb单视频_<timestamp>.csv` |
-| 💬 Comments | Collect top-level comments and replies | `ytb评论_<timestamp>.xlsx` |
-| 👤 Creator Discovery | Search channels by keyword, country, and subscriber count, with optional contact enrichment | `ytb红人_<timestamp>.csv` |
+| Video Search | Search videos by keyword and date, then collect video details | `ytb搜索视频_<timestamp>.csv` |
+| Channel Videos | Collect uploads from one or more channel URLs | `ytb主页视频_<timestamp>.csv` |
+| Single Videos | Collect details for video URLs, with optional downloads | `ytb单视频_<timestamp>.csv` |
+| Comments | Collect top-level comments and replies | `ytb评论_<timestamp>.xlsx` |
+| Creator Discovery | Search channels by keyword, country, and subscriber count, with optional contact enrichment | `ytb红人_<timestamp>.csv` |
 
 Typical use cases include cross-border operations, content research, brand monitoring, public-opinion analysis, and lawful data research.
 
-## 🧩 Project structure
+## Table of Contents
+
+- [Project structure](#project-structure)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Sample Downloads](#sample-downloads)
+- [Output Fields](#output-fields)
+- [Quick Start](#quick-start)
+- [Supported Platforms](#supported-platforms)
+- [API Keys and Quota](#api-keys-and-quota)
+- [Video Downloads](#video-downloads)
+- [Pricing](#pricing)
+- [License and Activation Rules](#license-and-activation-rules)
+- [FAQ](#faq)
+- [Changelog](#changelog)
+- [Compliance](#%EF%B8%8F-compliance)
+- [Get the App](#get-the-app)
+- [License](#license)
+
+## Project structure
 
 ```text
 docs/      GitHub Pages product homepage
@@ -45,21 +64,21 @@ examples/  Sample export files
 
 Skeleton entry point: [src/youtube_one_spider.py](src/youtube_one_spider.py)
 
-## ⚙️ Features
+## Features
 
 | Feature | Description |
 | --- | --- |
-| ✅ Five collection modules | Search, channel videos, single videos, comments, and creator discovery in one UI |
-| ✅ Multiple API keys | Multiple YouTube Data API v3 keys with automatic rotation when quota is exhausted |
-| ✅ Flexible filters | Date range, keyword, country/region, subscriber range, result limit, and more |
-| ✅ Rich video details | Views, likes, comments, duration, category, tags, definition, captions, live status, and more |
-| ✅ Optional downloads | MP4 downloads organized by keyword, channel, or single-video folder |
-| ✅ Comment controls | Sort by date/popularity, limit results, and include or exclude replies |
-| ✅ Creator enrichment | Optional About-page scraping for email addresses and social links |
-| ✅ Local exports | CSV/Excel files are written to the application folder |
-| ✅ Runtime logs | Logs are stored in `logs/` for troubleshooting |
+| Five collection modules | Search, channel videos, single videos, comments, and creator discovery in one UI |
+| Multiple API keys | Multiple YouTube Data API v3 keys with automatic rotation when quota is exhausted |
+| Flexible filters | Date range, keyword, country/region, subscriber range, result limit, and more |
+| Rich video details | Views, likes, comments, duration, category, tags, definition, captions, live status, and more |
+| Optional downloads | MP4 downloads organized by keyword, channel, or single-video folder |
+| Comment controls | Sort by date/popularity, limit results, and include or exclude replies |
+| Creator enrichment | Optional About-page scraping for email addresses and social links |
+| Local exports | CSV/Excel files are written to the application folder |
+| Runtime logs | Logs are stored in `logs/` for troubleshooting |
 
-## 🖼️ Screenshots
+## Screenshots
 
 ### 1. Video Search
 
@@ -127,7 +146,7 @@ These five samples come from actual v1.0 exports and keep the original column na
 
 Values reflect the collection snapshot. Video and channel descriptions, contact details, and local download paths were redacted. The comments sample omits comment text and author profile links, replaces author names and identifiers, and preserves the original reply relationships.
 
-## 📊 Output Fields
+## Output Fields
 
 > The actual CSV/Excel headers are currently in Chinese. The lists below describe the fields in English.
 
@@ -151,7 +170,7 @@ Video URL, comment ID, comment text, relative time, author, author channel ID, l
 
 Search keyword, page, video title, video URL, current video views, channel name, channel URL, channel ID, channel canonical URL, country, country code, subscriber count, video count, total views, channel creation date, channel description, channel keywords, Telegram, WhatsApp, Twitter, Facebook, Instagram, TikTok, email notes, email availability.
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Get the desktop app from the [product page](https://mgnb.pro/product/youtube). GitHub Releases will be used for packaged builds.
 2. Launch the app and log in. New users can select **Register / Renew**.
@@ -162,7 +181,7 @@ Search keyword, page, video title, video URL, current video views, channel name,
 
 > Comment collection does not require an API key. The other four modules require one.
 
-## 💻 Supported Platforms
+## Supported Platforms
 
 | Platform | Support |
 | --- | --- |
@@ -171,7 +190,7 @@ Search keyword, page, video title, video URL, current video views, channel name,
 
 yt-dlp and a static ffmpeg binary are bundled. End users do not need to install Python, yt-dlp, or ffmpeg separately.
 
-## 🔑 API Keys and Quota
+## API Keys and Quota
 
 - Uses the YouTube Data API v3. For first-time setup, see [How to get a YouTube Data API v3 key (Chinese)](https://mp.weixin.qq.com/s/cFQ8GM3EK5B448qLWytsBw).
 - Multiple keys can be entered, one per line.
@@ -179,7 +198,7 @@ yt-dlp and a static ffmpeg binary are bundled. End users do not need to install 
 - Keys are stored only in the local hidden configuration and are never uploaded to this repository.
 - Keep your keys private and never commit them to a public repository.
 
-## 📥 Video Downloads
+## Video Downloads
 
 ```text
 videos/<keyword>/        Video Search downloads
@@ -193,7 +212,7 @@ videos/单视频/            Single Videos downloads
 - A failed download does not prevent the video details from being written to CSV.
 - Make sure you have the necessary rights before downloading or using any video.
 
-## 💰 Pricing
+## Pricing
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -204,13 +223,13 @@ videos/单视频/            Single Videos downloads
 
 Purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
 
-## 🔐 License and Activation Rules
+## License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
 - The software is maintained by the author, and future versions will be published through GitHub Releases.
 
-## ❓ FAQ
+## FAQ
 
 <details>
 <summary>Do I need Python?</summary>
@@ -254,7 +273,7 @@ No additional purchase is required while your license is valid. See the purchase
 
 </details>
 
-## 🕒 Changelog
+## Changelog
 
 | Version | Date | Notes |
 | --- | --- | --- |
@@ -273,13 +292,13 @@ Do not use this software for:
 
 Users are responsible for their own use of the software.
 
-## 📦 Get the App
+## Get the App
 
 - Product page / purchase: https://mgnb.pro/product/youtube
 - GitHub Releases: https://github.com/mashukui/youtube_one_spider/releases
 - WeChat official account: `老男孩的平凡之路` — reply **`油管`** for the latest version
 
-## 📄 License
+## License
 
 Copyright (c) 2025-2026 马哥python说. All Rights Reserved.
 
