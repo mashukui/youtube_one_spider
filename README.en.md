@@ -18,22 +18,6 @@
 >
 > Windows and macOS are supported. No Python environment is required. This repository is used for product information, release distribution, and issue tracking. Production collection, licensing and download implementations are not public; a redacted UI skeleton is provided under `src/`.
 
-## Overview
-
-`youtube_one_spider` is the GitHub project page for **YouTube One Spider v1.0**.
-
-It combines five common YouTube data collection workflows in one desktop application:
-
-| Tab | Purpose | Default Output |
-| --- | --- | --- |
-| Video Search | Search videos by keyword and date, then collect video details | `ytb搜索视频_<timestamp>.csv` |
-| Channel Videos | Collect uploads from one or more channel URLs | `ytb主页视频_<timestamp>.csv` |
-| Single Videos | Collect details for video URLs, with optional downloads | `ytb单视频_<timestamp>.csv` |
-| Comments | Collect top-level comments and replies | `ytb评论_<timestamp>.xlsx` |
-| Creator Discovery | Search channels by keyword, country, and subscriber count, with optional contact enrichment | `ytb红人_<timestamp>.csv` |
-
-Typical use cases include cross-border operations, content research, brand monitoring, public-opinion analysis, and lawful data research.
-
 ## Table of Contents
 
 - [Project structure](#project-structure)
@@ -52,6 +36,22 @@ Typical use cases include cross-border operations, content research, brand monit
 - [Compliance](#%EF%B8%8F-compliance)
 - [Get the App](#get-the-app)
 - [License](#license)
+
+## Overview
+
+`youtube_one_spider` is the GitHub project page for **YouTube One Spider v1.0**.
+
+It combines five common YouTube data collection workflows in one desktop application:
+
+| Tab | Purpose | Default Output |
+| --- | --- | --- |
+| Video Search | Search videos by keyword and date, then collect video details | `ytb搜索视频_<timestamp>.csv` |
+| Channel Videos | Collect uploads from one or more channel URLs | `ytb主页视频_<timestamp>.csv` |
+| Single Videos | Collect details for video URLs, with optional downloads | `ytb单视频_<timestamp>.csv` |
+| Comments | Collect top-level comments and replies | `ytb评论_<timestamp>.xlsx` |
+| Creator Discovery | Search channels by keyword, country, and subscriber count, with optional contact enrichment | `ytb红人_<timestamp>.csv` |
+
+Typical use cases include cross-border operations, content research, brand monitoring, public-opinion analysis, and lawful data research.
 
 ## Project structure
 
