@@ -14,8 +14,6 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> YouTube爬虫软件，支持搜索视频、主页视频、单视频、评论和红人采集。
-
 ## 目录
 
 - [项目结构](#项目结构)

@@ -14,8 +14,6 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> YouTube scraper supporting video search, channel videos, single videos, comments, and creator discovery.
-
 ## Table of Contents
 
 - [Project structure](#project-structure)
