@@ -14,9 +14,7 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> A desktop GUI for YouTube data collection, covering keyword search, channel videos, video details, comments, and creator discovery.
->
-> Windows and macOS are supported. No Python environment is required. This repository is used for product information, release distribution, and issue tracking. Production collection, licensing and download implementations are not public; a redacted UI skeleton is provided under `src/`.
+> YouTube scraper supporting video search, channel videos, single videos, comments, and creator discovery.
 
 ## Table of Contents
 
