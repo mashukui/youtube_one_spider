@@ -16,22 +16,15 @@
 
 ## Table of Contents
 
-- [Project structure](#project-structure)
 - [Features](#features)
 - [Screenshots](#screenshots)
-- [Sample Downloads](#sample-downloads)
 - [Output Fields](#output-fields)
 - [Quick Start](#quick-start)
-- [Supported Platforms](#supported-platforms)
-- [API Keys and Quota](#api-keys-and-quota)
-- [Video Downloads](#video-downloads)
-- [Pricing](#pricing)
-- [License and Activation Rules](#license-and-activation-rules)
+- [Pricing and License](#pricing-and-license)
 - [FAQ](#faq)
 - [Changelog](#changelog)
 - [Compliance](#%EF%B8%8F-compliance)
 - [Get the App](#get-the-app)
-- [License](#license)
 
 ## Overview
 
@@ -49,7 +42,7 @@ It combines five common YouTube data collection workflows in one desktop applica
 
 Typical use cases include cross-border operations, content research, brand monitoring, public-opinion analysis, and lawful data research.
 
-## Project structure
+### Project structure
 
 ```text
 docs/      GitHub Pages product homepage
@@ -128,7 +121,7 @@ Downloaded videos are saved under `videos/` in keyword, channel, or single-video
 
 ![Downloaded video files](docs/images/download-result.jpg)
 
-## Sample Downloads
+### Sample Downloads
 
 These five samples come from actual v1.0 exports and keep the original column names and order. The CSV files use UTF-8 with a BOM and can be opened in Excel, WPS Office, or pandas.
 
@@ -177,7 +170,7 @@ Search keyword, page, video title, video URL, current video views, channel name,
 
 > Comment collection does not require an API key. The other four modules require one.
 
-## Supported Platforms
+### Supported Platforms
 
 | Platform | Support |
 | --- | --- |
@@ -186,7 +179,7 @@ Search keyword, page, video title, video URL, current video views, channel name,
 
 yt-dlp and a static ffmpeg binary are bundled. End users do not need to install Python, yt-dlp, or ffmpeg separately.
 
-## API Keys and Quota
+### API Keys and Quota
 
 - Uses the YouTube Data API v3. For first-time setup, see [How to get a YouTube Data API v3 key (Chinese)](https://mp.weixin.qq.com/s/cFQ8GM3EK5B448qLWytsBw).
 - Multiple keys can be entered, one per line.
@@ -194,7 +187,7 @@ yt-dlp and a static ffmpeg binary are bundled. End users do not need to install 
 - Keys are stored only in the local hidden configuration and are never uploaded to this repository.
 - Keep your keys private and never commit them to a public repository.
 
-## Video Downloads
+### Video Downloads
 
 ```text
 videos/<keyword>/        Video Search downloads
@@ -208,7 +201,7 @@ videos/单视频/            Single Videos downloads
 - A failed download does not prevent the video details from being written to CSV.
 - Make sure you have the necessary rights before downloading or using any video.
 
-## Pricing
+## Pricing and License
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -219,7 +212,7 @@ videos/单视频/            Single Videos downloads
 
 Purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
 
-## License and Activation Rules
+### License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
@@ -288,19 +281,19 @@ Do not use this software for:
 
 Users are responsible for their own use of the software.
 
-## Get the App
-
-- Product page / purchase: https://mgnb.pro/product/youtube
-- GitHub Releases: https://github.com/mashukui/youtube_one_spider/releases
-- WeChat official account: `老男孩的平凡之路` — reply **`油管`** for the latest version
-
-## License
+### License
 
 Copyright (c) 2025-2026 马哥python说. All Rights Reserved.
 
 This is commercial software protected by copyright law. Without written authorization from the author, no individual or organization may copy, distribute, publish, reverse engineer, decompile, disassemble, resell, or otherwise commercially exploit this software.
 
 Contact the author for licensing.
+
+## Get the App
+
+- Product page / purchase: https://mgnb.pro/product/youtube
+- GitHub Releases: https://github.com/mashukui/youtube_one_spider/releases
+- WeChat official account: `老男孩的平凡之路` — reply **`油管`** for the latest version
 
 ---
 

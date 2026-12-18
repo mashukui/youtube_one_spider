@@ -16,23 +16,15 @@
 
 ## 目录
 
-- [项目结构](#项目结构)
 - [功能概览](#功能概览)
 - [界面与结果](#界面与结果)
-- [示例数据下载](#示例数据下载)
 - [输出字段](#输出字段)
 - [快速开始](#快速开始)
-- [演示视频](#演示视频)
-- [支持系统](#支持系统)
-- [API Key 与配额](#api-key-与配额)
-- [视频下载](#视频下载)
-- [价格说明](#价格说明)
-- [授权规则](#授权规则)
+- [价格与授权](#价格与授权)
 - [常见问题](#常见问题)
 - [更新日志](#更新日志)
 - [合规声明](#%EF%B8%8F-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
 - [获取软件](#获取软件)
-- [License](#license)
 
 ## 软件简介
 
@@ -50,7 +42,7 @@
 
 适合跨境运营、内容分析、舆情研究、竞品监测和数据研究等合法合规场景。
 
-## 项目结构
+### 项目结构
 
 ```text
 docs/       GitHub Pages 产品主页
@@ -129,7 +121,7 @@ examples/   采集结果示例
 
 ![下载的视频文件](docs/images/download-result.jpg)
 
-## 示例数据下载
+### 示例数据下载
 
 五份样例来自 v1.0 的真实采集导出，保留原始列名和列顺序。CSV 使用带 BOM 的 UTF-8 编码，可用 Excel、WPS 或 pandas 打开。
 
@@ -198,11 +190,11 @@ telegram链接,whatsapp链接,twitter链接,facebook链接,instagram链接,tikto
 
 > 评论采集不需要 API Key；其余四个功能需要配置 Key。
 
-## 演示视频
+### 演示视频
 
 [点击观看：YouTube 五合一采集软件完整使用演示](https://www.bilibili.com/video/BV1oUC1zEEsu/)
 
-## 支持系统
+### 支持系统
 
 | 系统 | 支持情况 |
 | --- | --- |
@@ -211,7 +203,7 @@ telegram链接,whatsapp链接,twitter链接,facebook链接,instagram链接,tikto
 
 软件已内置 yt-dlp 和静态 ffmpeg，最终用户不需要另外安装 Python、yt-dlp 或 ffmpeg。
 
-## API Key 与配额
+### API Key 与配额
 
 - 使用 YouTube Data API v3。首次配置请参考[申请 YouTube Data API v3 Key 的图文教程](https://mp.weixin.qq.com/s/cFQ8GM3EK5B448qLWytsBw)。
 - 支持一行填写一个 Key，可配置多个。
@@ -219,7 +211,7 @@ telegram链接,whatsapp链接,twitter链接,facebook链接,instagram链接,tikto
 - Key 只保存在本地隐藏配置中，不会上传到本仓库。
 - 请妥善保管自己的 Key，不要提交到公开仓库或发给他人。
 
-## 视频下载
+### 视频下载
 
 ```text
 videos/关键词/      搜索视频下载
@@ -233,7 +225,7 @@ videos/单视频/      单视频下载
 - 下载失败不会影响同行的视频详情写入 CSV；
 - 请确保下载和使用视频的合法授权。
 
-## 价格说明
+## 价格与授权
 
 | 类型 | 使用期限 | 价格 | 适用场景 |
 | --- | --- | --- | --- |
@@ -244,7 +236,7 @@ videos/单视频/      单视频下载
 
 开通入口：[https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
 
-## 授权规则
+### 授权规则
 
 - 软件采用账号密码登录（购买后获得手机号和密码），一机一码，一个账号仅支持一台电脑使用。
 - 一台电脑仅允许运行一个软件实例，不支持多开。
@@ -313,19 +305,19 @@ videos/单视频/      单视频下载
 
 因使用者不当使用造成的风险和责任，由使用者自行承担。
 
-## 获取软件
-
-- 产品主页/开通：https://mgnb.pro/product/youtube
-- GitHub Releases：https://github.com/mashukui/youtube_one_spider/releases
-- 公众号：`老男孩的平凡之路`，后台回复 **`油管`** 获取最新版
-
-## License
+### License
 
 Copyright (c) 2025-2026 马哥python说. All Rights Reserved.
 
 本软件为商业付费软件，受版权法保护。未经作者书面授权，任何个人或组织不得复制、分发、传播、逆向工程、反编译、反汇编或将本软件用于商业转售。
 
 获取授权请联系作者。
+
+## 获取软件
+
+- 产品主页/开通：https://mgnb.pro/product/youtube
+- GitHub Releases：https://github.com/mashukui/youtube_one_spider/releases
+- 公众号：`老男孩的平凡之路`，后台回复 **`油管`** 获取最新版
 
 ---
 
